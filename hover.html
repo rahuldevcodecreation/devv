@@ -913,7 +913,7 @@
     padding: 50px;
     display: flex;
     justify-content: center;
-    gap: 20px;
+    gap: 36px;
     flex-wrap: wrap;
   }
 
@@ -932,12 +932,13 @@
     position: relative;
   }
 
-  .card-img img {
+
+.card-img img {
     width: 100%;
-    height: 100%;
+    height: 232px;
     object-fit: cover;
     transition: transform 0.5s ease;
-  }
+}
 
   /* 👇 Hover effect only on image */
   .card-img:hover img {
@@ -951,18 +952,20 @@
     font-size: 14px;
     padding: 10px 10px;
     font-weight: bold;
-    bottom: 236px;
+    top: 241px;
   }
 
   .card-content {
     padding: 20px;
   }
+  
 
   .title {
     font-size: 18px;
     font-weight: bold;
     margin-bottom: 10px;
     color: #333;
+    margin-top: 12px;
   }
 
   .duration {
@@ -970,21 +973,23 @@
     align-items: center;
     color: #888;
     font-size: 14px;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
   }
 
-  .price {
+ .price {
     font-size: 20px;
-    font-weight: bold;
-    color: #e74c3c;
-  }
+    font-weight: 900;
+    color: #f97150;
+    float: right;
+}
 
-  .old-price {
+.old-price {
     text-decoration: line-through;
     color: #aaa;
     margin-left: 10px;
     font-size: 14px;
-  }
+    margin-top: -37px;
+}
 
   .stars {
     color: #f39c12;
@@ -994,6 +999,17 @@
   .duration img {
     padding-right: 10px;
   }
+  .title p {
+    padding-left: 54px;
+}
+.title img {
+    margin-top: -56px;
+    width: 36px;
+}
+span {
+    color: #8f8585;
+} 
+
 </style>
 </head>
 
@@ -1007,8 +1023,8 @@
     </div>
     <div class="card-content">
       <div class="tag">Best Seller</div>
-      <div class="title"><span><img src="http://localhost/kALI/wp-content/uploads/2025/09/image.png"
-            width="30px"></span>Venice, Rome and Milan – 9 Days 8 Nights</div>
+      <div class="title"><p>Venice, Rome and Milan – 9 Days 8 Nights </p><span><img src="http://localhost/kALI/wp-content/uploads/2025/09/image.png"
+            width="30px"></span></div>
       <div class="duration"><span><img src="img/time-left.png" width="20px"></span> 7 Days</div>
       <div class="stars"><img src="img/star.png" width="20px">
         <img src="img/star.png" width="20px">
@@ -1017,7 +1033,11 @@
         <img src="img/star.png" width="20px">
         <span>(1 Review)</span>
       </div>
-      <div class="price">$3,500 <span class="old-price">$4,300</span></div>
+      <div class="price">
+        <div class="old-price">$4,300</div>
+        <div class="price">$3,500</div>
+      </div>
+
     </div>
   </div>
 
@@ -1029,11 +1049,21 @@
     </div>
     <div class="card-content">
       <div class="tag">Best Seller</div>
-      <div class="title"><span><img src="http://localhost/kALI/wp-content/uploads/2025/09/image.png"
-            width="30px"></span>Enquiry Form Only – Paris – 6 Days</div>
+      <div class="title"><p>Enquiry Form Only – Paris – 6 Days</p><span><img src="http://localhost/kALI/wp-content/uploads/2025/09/image.png"
+            width="30px"></span></div>
       <div class="duration"><span><img src="img/time-left.png" width="20px"></span> 5 Days</div>
-      <div class="stars">⭐⭐⭐⭐⭐ (2 Reviews)</div>
-      <div class="price">$2,000 <span class="old-price">$3,700</span></div>
+      <div class="stars"><img src="img/star.png" width="20px">
+        <img src="img/star.png" width="20px">
+        <img src="img/star.png" width="20px">
+        <img src="img/star.png" width="20px">
+        <img src="img/star.png" width="20px">
+        <span>(2 Review)</span>
+      </div>
+      <div class="price">
+        <div class="old-price">$3,700</div>
+        <div class="price">$2,000</div>
+      </div>
+
     </div>
   </div>
 
@@ -1041,15 +1071,22 @@
   <div class="card">
     <div class="card-img">
       <img src="http://localhost/kALI/wp-content/uploads/2025/09/shutterstock_647526577-700x500-1.jpg" alt="Moscow">
-
     </div>
     <div class="card-content">
-      <div class="tag">Best Seller</div>
-      <div class="title"><span><img src="http://localhost/kALI/wp-content/uploads/2025/09/image.png"
-            width="30px"></span>Two Capitals Tour of 7 days and 6 nights From Moscow</div>
+      <div class="title"><p>Two Capitals Tour of 7 days and 6 nights From Moscow</p><span><img src="http://localhost/kALI/wp-content/uploads/2025/09/image.png"
+            width="30px"></span></div>
       <div class="duration"><span><img src="img/time-left.png" width="20px"></span> 8 Days 7 Nights</div>
-      <div class="stars">⭐⭐⭐⭐⭐ (1 Review)</div>
-      <div class="price">$3,500 <span class="old-price">$3,880</span></div>
+      <div class="stars"><img src="img/star.png" width="20px">
+        <img src="img/star.png" width="20px">
+        <img src="img/star.png" width="20px">
+        <img src="img/star.png" width="20px">
+        <img src="img/star.png" width="20px">
+        <span>(1 Review)</span>
+      </div>
+      <div class="price">
+        <div class="old-price">$3,880</div>
+        <div class="price">$3,500</div>
+      </div>
     </div>
   </div>
 </div>
