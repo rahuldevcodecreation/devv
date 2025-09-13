@@ -1,0 +1,87 @@
+input[type="submit"] {
+    background-color: #f97150;
+	    margin-left: -10px;
+	    padding: 12px 40px 12px 40px;
+	
+
+}
+
+select#ofpost_tag {
+    display: none;
+}
+
+	input[type="text"] {
+    width: 150px;
+}
+
+.box-tab {
+    margin: 10px 0;
+}
+.effect {
+    position: relative;
+    overflow: hidden;
+    background: #3085a3;
+    text-align: center;
+    cursor: pointer;
+}
+.effect {
+    margin: auto;
+    box-shadow: 0 0 15px 5px rgba(0, 0, 0, .07);
+    background-color: #fff;
+    border: none;
+}
+.effect img {
+    position: relative;
+    display: block;
+    min-height: 100%;
+    opacity: 1;
+}
+.effect.effect-two .tab-text {
+    position: absolute;
+    width: 100%;
+    top: 0px;
+    bottom: 0;
+    padding: 1em;
+    height: 100%;
+    color: #3c4a50;
+    -webkit-transition: -webkit-transform .35s;
+    transition: transform .35s;
+    -webkit-transform: translate3d(0, 100%, 0);
+    transform: translate3d(0, 100%, 0);
+    background: #00000075;
+}
+.effect.effect-two p.description {
+    position: absolute;
+    font-size: 1rem!important;
+    color: #fff;
+    text-transform: none;
+    opacity: 0;
+    -webkit-backface-visibility: hidden;
+    -webkit-transition: opacity .35s;
+    transition: opacity .35s;
+    line-height: 18px;
+    padding: 10px 50px;
+    /* background-color: rgba(0, 0, 0, .5); */
+    right: 0px;
+    left: 0px;
+    width: 100%;
+    -webkit-clip-path: polygon(25% 0, 100% 0, 75% 100%, 0 100%);
+    clip-path: polygon(0% 0, 100% 0, 100% 100%, 0% 100%);
+    top: 40%;
+    height: 100%;
+    bottom: 0px;
+}
+.effect.effect-two:hover .tab-text, .effect.effect-two:hover h2, .effect.effect-two:hover p.icon-links a {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+    padding-right: 10px;
+}
+.effect.effect-two:hover p.description {
+    opacity: 1;
+}
+.tab-text h2 {
+    color: #f97150;
+}
+.description p{
+    width: 100%;
+}
